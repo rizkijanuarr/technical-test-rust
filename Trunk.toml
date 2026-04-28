@@ -1,0 +1,5 @@
+[build]
+index = "index.html"
+
+[[assets]]
+path = "favicon.ico"
